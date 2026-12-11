@@ -146,20 +146,16 @@ An interactive virtual herbal garden that combines web technologies and 3D visua
   </picture>
 </div>
 
+
 ## 📈 My Contribution Activity
 
 <div align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Sangeeta-20-stack&theme=tokyo-night&hide_border=true&area=true"
-    alt="Sangeeta's GitHub Activity Graph"
-    width="100%"
-  />
-</div>
 
-<div align="center">
-  <i>✨ Every contribution tells a story of learning, building and growing!</i>
-</div>
+[![GitHub Activity](https://ghchart.rshah.org/00C9A7/Sangeeta-20-stack)](https://github.com/Sangeeta-20-stack)
 
+✨ Every contribution tells a story of learning, building and growing!
+
+</div>
 
 ---
 
