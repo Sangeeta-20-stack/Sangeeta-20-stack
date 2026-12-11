@@ -135,22 +135,25 @@ An interactive virtual herbal garden that combines web technologies and 3D visua
 
 ---
 
+
 ## 🐍 Watch My Contributions Get Eaten!
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Sangeeta-20-stack/Sangeeta-20-stack/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub Contribution Snake" width="100%" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sangeeta-20-stack/Sangeeta-20-stack/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sangeeta-20-stack/Sangeeta-20-stack/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Sangeeta-20-stack/Sangeeta-20-stack/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
 </div>
 
 ## 📈 My Contribution Activity
 
 <div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sangeeta-20-stack&bg_color=0d1117&color=00C9A7&line=00C9A7&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph">
+</div>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sangeeta-20-stack&bg_color=0d1117&color=00C9A7&line=00C9A7&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
-
-*Every commit is a step forward. Building, learning, and improving — one day at a time! 🚀*
-
+<div align="center">
+  <i>Every commit is a step forward. Building, learning, and improving — one day at a time! 🚀</i>
 </div>
 
 ---
