@@ -81,12 +81,19 @@ Currently pursuing my **B.Tech in Information Technology (2027)**, I work at the
 
 ### 🤖 1. PrepMind AI — AI-Powered Interview Preparation
 
-\<a href="[https://github.com/Sangeeta-20-stack/PrepMind-AI](https://github.com/Sangeeta-20-stack/PrepMind-AI)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square\&logo=github)" alt="GitHub Repository" />
-\</a>
-\<a href="[https://prepmind-ai-3.onrender.com/](https://prepmind-ai-3.onrender.com/)">
-&#x20; \<img src="[https://img.shields.io/badge/Live-Demo-00C9A7?style=flat-square&logo=render&logoColor=white](https://img.shields.io/badge/Live-Demo-00C9A7?style=flat-square\&logo=render\&logoColor=white)" alt="Live Demo" />
-\</a>
+### 🤖 1. PrepMind AI — AI-Powered Interview Preparation
+
+<p align="center">
+  <img width="1836" height="1042" alt="Screenshot 2026-12-11 185459" src="https://github.com/user-attachments/assets/8c8b94b6-22b3-4080-9f67-2fba23b434f0" />
+
+</p>
+
+<a href="https://github.com/Sangeeta-20-stack/PrepMind-AI">
+  <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github" alt="GitHub Repository" />
+</a>
+<a href="https://prepmind-ai-3.onrender.com/">
+  <img src="https://img.shields.io/badge/Live-Demo-00C9A7?style=flat-square&logo=render&logoColor=white" alt="Live Demo" />
+</a>
 
 An AI-powered interview preparation platform that generates role-specific interview questions and AI-generated answers using OpenAI  API.
 
@@ -106,6 +113,7 @@ An AI-powered interview preparation platform that generates role-specific interv
 \<a href="[https://github.com/Sangeeta-20-stack/OncoVista](https://github.com/Sangeeta-20-stack/OncoVista)">
 &#x20; \<img src="[https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square\&logo=github)" alt="GitHub Repository" />
 \</a>
+<img width="1387" height="752" alt="Screenshot 2026-12-11 190647" src="https://github.com/user-attachments/assets/5158240e-424a-4784-99c3-8d1c6faca0b8" />
 
 A full-stack research application that integrates a pretrained Multi-View Graph Convolutional Network (MultiViewGCN) with a web interface for breast cancer stage classification using multi-omics data.
 
@@ -123,12 +131,17 @@ A full-stack research application that integrates a pretrained Multi-View Graph 
 
 ### 📊 3. FlowViz — Interactive DSA Visualizer
 
-\<a href="[https://github.com/Sangeeta-20-stack/FlowViz](https://github.com/Sangeeta-20-stack/FlowViz)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square\&logo=github)" alt="GitHub Repository" />
-\</a>
-\<a href="[https://flow-viz.vercel.app/](https://flow-viz.vercel.app/)">
-&#x20; \<img src="[https://img.shields.io/badge/Live-Demo-3B82F6?style=flat-square&logo=vercel&logoColor=white](https://img.shields.io/badge/Live-Demo-3B82F6?style=flat-square\&logo=vercel\&logoColor=white)" alt="Live Demo" />
-\</a>
+<p align="center">
+  <img width="1912" height="992" alt="Screenshot 2026-12-11 195448" src="https://github.com/user-attachments/assets/0b551664-1923-4f27-aa78-d40ae7436f8b" />
+
+</p>
+
+<a href="https://github.com/Sangeeta-20-stack/FlowViz">
+  <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github" alt="GitHub Repository" />
+</a>
+<a href="https://flow-viz.vercel.app/">
+  <img src="https://img.shields.io/badge/Live-Demo-3B82F6?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
+</a>
 
 An interactive learning platform that transforms complex Data Structures and Algorithms concepts into animated, step-by-step visual experiences.
 
@@ -146,12 +159,17 @@ An interactive learning platform that transforms complex Data Structures and Alg
 
 ### 🔐 4. ShieldShare — Secure File Sharing
 
-\<a href="[https://github.com/Sangeeta-20-stack/ShieldShare](https://github.com/Sangeeta-20-stack/ShieldShare)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square\&logo=github)" alt="GitHub Repository" />
-\</a>
-\<a href="[https://shieldshare-3sdk.onrender.com/](https://shieldshare-3sdk.onrender.com/)">
-&#x20; \<img src="[https://img.shields.io/badge/Live-Demo-00C9A7?style=flat-square&logo=render&logoColor=white](https://img.shields.io/badge/Live-Demo-00C9A7?style=flat-square\&logo=render\&logoColor=white)" alt="Live Demo" />
-\</a>
+<p align="center">
+ <img width="1898" height="986" alt="Screenshot 2026-12-11 191252" src="https://github.com/user-attachments/assets/2db37a36-1f09-4a0b-a66f-57d754618d7f" />
+
+</p>
+
+<a href="https://github.com/Sangeeta-20-stack/ShieldShare">
+  <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github" alt="GitHub Repository" />
+</a>
+<a href="https://shieldshare-3sdk.onrender.com/">
+  <img src="https://img.shields.io/badge/Live-Demo-00C9A7?style=flat-square&logo=render&logoColor=white" alt="Live Demo" />
+</a>
 
 A full-stack file-sharing application focused on controlled file access, secure sharing workflows, and a simple user experience.
 
@@ -169,12 +187,17 @@ A full-stack file-sharing application focused on controlled file access, secure 
 
 ### 📄 5. CV Spark — AI-Powered Resume Builder
 
-\<a href="[https://github.com/Sangeeta-20-stack/ResumeBuilder](https://github.com/Sangeeta-20-stack/ResumeBuilder)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square\&logo=github)" alt="GitHub Repository" />
-\</a>
-\<a href="[https://cvspark-236p.onrender.com/](https://cvspark-236p.onrender.com/)">
-&#x20; \<img src="[https://img.shields.io/badge/Live-Demo-00C9A7?style=flat-square&logo=render&logoColor=white](https://img.shields.io/badge/Live-Demo-00C9A7?style=flat-square\&logo=render\&logoColor=white)" alt="Live Demo" />
-\</a>
+<p align="center">
+  <img width="1912" height="986" alt="Screenshot 2026-12-11 193931" src="https://github.com/user-attachments/assets/f2ab412e-7095-43ed-b861-a541ee053a7c" />
+
+</p>
+
+<a href="https://github.com/Sangeeta-20-stack/ResumeBuilder">
+  <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github" alt="GitHub Repository" />
+</a>
+<a href="https://cvspark-236p.onrender.com/">
+  <img src="https://img.shields.io/badge/Live-Demo-00C9A7?style=flat-square&logo=render&logoColor=white" alt="Live Demo" />
+</a>
 
 A resume-building application that helps users create, customize, and manage professional resumes with ATS-focused features.
 
@@ -192,7 +215,17 @@ A resume-building application that helps users create, customize, and manage pro
 
 ### 🌿 6. HerbVerse — Virtual Herbal Garden
 
-\<a href="[https://github.com/Sangeeta-20-stack/HerbVerse](https://github.com/Sangeeta-20-stack/HerbVerse)">   \<img src="[https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square\&logo=github)" alt="GitHub Repository" /> \</a> \<a href="[https://herbverse.onrender.com/](https://herbverse.onrender.com/)">   \<img src="[https://img.shields.io/badge/Live-Demo-22C55E?style=flat-square&logo=render&logoColor=white](https://img.shields.io/badge/Live-Demo-22C55E?style=flat-square\&logo=render\&logoColor=white)" alt="Live Demo" /> \</a>
+<p align="center">
+  <img width="1880" height="986" alt="Screenshot 2026-12-11 194451" src="https://github.com/user-attachments/assets/75727345-af4c-457f-b549-6b7a4ba80184" />
+
+</p>
+
+<a href="https://github.com/Sangeeta-20-stack/HerbVerse">
+  <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github" alt="GitHub Repository" />
+</a>
+<a href="https://herbverse.onrender.com/">
+  <img src="https://img.shields.io/badge/Live-Demo-22C55E?style=flat-square&logo=render&logoColor=white" alt="Live Demo" />
+</a>
 
 An interactive virtual herbal garden that combines 3D visualization and botanical information to make exploring medicinal plants more engaging.
 
