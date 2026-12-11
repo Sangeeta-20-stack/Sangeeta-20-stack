@@ -99,7 +99,7 @@ A secure file-sharing application designed to simplify file exchange while focus
 
 **Tech:** Full Stack Web Development
 
-### 📄 [ResumeBuilder](https://github.com/Sangeeta-20-stack/ResumeBuilder)
+### 📄 [CVSpark](https://github.com/Sangeeta-20-stack/ResumeBuilder)
 
 A resume-building application that allows users to create and manage resumes with CRUD functionality and REST API integration.
 
@@ -130,6 +130,26 @@ An interactive virtual herbal garden that combines web technologies and 3D visua
 ### 🏆 GitHub Achievements
 
 <img width="95%" src="https://github-profile-trophy.vercel.app/?username=Sangeeta-20-stack&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" />
+
+</div>
+
+---
+
+## 🐍 Watch My Contributions Get Eaten!
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Sangeeta-20-stack/Sangeeta-20-stack/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub Contribution Snake" width="100%" />
+
+</div>
+
+## 📈 My Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sangeeta-20-stack&bg_color=0d1117&color=00C9A7&line=00C9A7&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
+
+*Every commit is a step forward. Building, learning, and improving — one day at a time! 🚀*
 
 </div>
 
