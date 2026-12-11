@@ -75,9 +75,7 @@ Currently pursuing my **B.Tech in Information Technology (2027)**, I work at the
 
 ## 🚀 Featured Projects
 
-\<p align="center">
-&#x20; \<i>A selection of applications and experiments I've designed, developed, and brought to life.\</i>
-\</p>
+
 
 ### 🤖 1. PrepMind AI — AI-Powered Interview Preparation
 
