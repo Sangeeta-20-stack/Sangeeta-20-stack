@@ -149,12 +149,17 @@ An interactive virtual herbal garden that combines web technologies and 3D visua
 ## 📈 My Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sangeeta-20-stack&bg_color=0d1117&color=00C9A7&line=00C9A7&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Sangeeta-20-stack&theme=tokyo-night&hide_border=true&area=true"
+    alt="Sangeeta's GitHub Activity Graph"
+    width="100%"
+  />
 </div>
 
 <div align="center">
-  <i>Every commit is a step forward. Building, learning, and improving — one day at a time! 🚀</i>
+  <i>✨ Every contribution tells a story of learning, building and growing!</i>
 </div>
+
 
 ---
 
