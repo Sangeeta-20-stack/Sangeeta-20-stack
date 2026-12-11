@@ -81,28 +81,13 @@ Currently pursuing my **B.Tech in Information Technology (2027)**, I work at the
 
 ### 🤖 1. PrepMind AI — AI-Powered Interview Preparation
 
-### 🤖 1. PrepMind AI — AI-Powered Interview Preparation
-
-<p align="center">
-  <img width="1836" height="1042" alt="Screenshot 2026-12-11 185459" src="https://github.com/user-attachments/assets/8c8b94b6-22b3-4080-9f67-2fba23b434f0" />
-
-</p>
-
-<a href="https://github.com/Sangeeta-20-stack/PrepMind-AI">
-  <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github" alt="GitHub Repository" />
-</a>
-<a href="https://prepmind-ai-3.onrender.com/">
-  <img src="https://img.shields.io/badge/Live-Demo-00C9A7?style=flat-square&logo=render&logoColor=white" alt="Live Demo" />
-</a>
-
-An AI-powered interview preparation platform that generates role-specific interview questions and AI-generated answers using OpenAI  API.
+PrepMind AI is an intelligent interview preparation platform that helps candidates prepare for technical roles through personalized, AI-generated interview questions and answers. Users can explore role-specific content and organize their preparation through an authenticated platform with persistent data storage.
 
 **Key Highlights**
-
-- Role-specific interview question generation.
-- AI-generated answers using Gemini API.
-- JWT-based authentication.
-- MongoDB persistence for user data and interview content.
+- Generates interview questions tailored to specific job roles and technologies.
+- Uses the Gemini API to generate relevant, AI-powered answers.
+- Implements JWT-based authentication for secure user access.
+- Stores user information and interview preparation data in MongoDB.
 
 **Tech Stack:** React.js · Node.js · Express.js · MongoDB · Gemini API · JWT
 
@@ -110,20 +95,14 @@ An AI-powered interview preparation platform that generates role-specific interv
 
 ### 🧬 2. OncoVista — Multi-Omics Cancer Stage Prediction
 
-\<a href="[https://github.com/Sangeeta-20-stack/OncoVista](https://github.com/Sangeeta-20-stack/OncoVista)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square\&logo=github)" alt="GitHub Repository" />
-\</a>
-<img width="1387" height="752" alt="Screenshot 2026-12-11 190647" src="https://github.com/user-attachments/assets/5158240e-424a-4784-99c3-8d1c6faca0b8" />
-
-A full-stack research application that integrates a pretrained Multi-View Graph Convolutional Network (MultiViewGCN) with a web interface for breast cancer stage classification using multi-omics data.
+OncoVista is a full-stack research application that combines multi-omics data analysis with Graph Neural Networks to explore breast cancer stage classification. It integrates a pretrained MultiViewGCN model with an interactive web interface, making molecular data submission, preprocessing, and prediction results easier to explore.
 
 **Key Highlights**
-
-- Integrates RNA expression, somatic mutation, microRNA, and protein expression data.
-- Graph neural network-based classification.
-- Automated molecular data preprocessing.
-- CSV and JSON-based patient data submission.
-- Stage-wise prediction score visualization and downloadable reports.
+- Integrates four molecular data types: RNA expression, somatic mutations, microRNA, and protein expression.
+- Uses a pretrained MultiViewGCN architecture for multi-view graph-based classification.
+- Automates molecular data preprocessing before model inference.
+- Supports patient data submission through CSV and JSON formats.
+- Visualizes stage-wise prediction scores and provides downloadable reports.
 
 **Tech Stack:** Python · FastAPI · React.js · PyTorch · PyTorch Geometric · Scikit-learn · Pandas
 
@@ -131,27 +110,14 @@ A full-stack research application that integrates a pretrained Multi-View Graph 
 
 ### 📊 3. FlowViz — Interactive DSA Visualizer
 
-<p align="center">
-  <img width="1912" height="992" alt="Screenshot 2026-12-11 195448" src="https://github.com/user-attachments/assets/0b551664-1923-4f27-aa78-d40ae7436f8b" />
-
-</p>
-
-<a href="https://github.com/Sangeeta-20-stack/FlowViz">
-  <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github" alt="GitHub Repository" />
-</a>
-<a href="https://flow-viz.vercel.app/">
-  <img src="https://img.shields.io/badge/Live-Demo-3B82F6?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
-</a>
-
-An interactive learning platform that transforms complex Data Structures and Algorithms concepts into animated, step-by-step visual experiences.
+FlowViz is an interactive algorithm visualization platform designed to make Data Structures and Algorithms easier to understand through dynamic, step-by-step demonstrations. It allows learners to explore how algorithms work, observe their execution, and understand the operations performed during the process.
 
 **Key Highlights**
-
-- Sorting and searching algorithm visualizations.
-- Graph traversal and dynamic programming demonstrations.
-- Backtracking, greedy, and other algorithm visualizations.
-- Live tracking of algorithm operations and progress.
-- Code examples in Java, Python, C++, and JavaScript.
+- Provides interactive visualizations for sorting and searching algorithms.
+- Demonstrates graph traversal and dynamic programming concepts.
+- Covers backtracking, greedy algorithms, and other problem-solving techniques.
+- Tracks algorithm execution through live operation and progress indicators.
+- Includes code implementations in Java, Python, C++, and JavaScript.
 
 **Tech Stack:** React.js · D3.js · Framer Motion · Tailwind CSS · Vite
 
@@ -159,27 +125,14 @@ An interactive learning platform that transforms complex Data Structures and Alg
 
 ### 🔐 4. ShieldShare — Secure File Sharing
 
-<p align="center">
- <img width="1898" height="986" alt="Screenshot 2026-12-11 191252" src="https://github.com/user-attachments/assets/2db37a36-1f09-4a0b-a66f-57d754618d7f" />
-
-</p>
-
-<a href="https://github.com/Sangeeta-20-stack/ShieldShare">
-  <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github" alt="GitHub Repository" />
-</a>
-<a href="https://shieldshare-3sdk.onrender.com/">
-  <img src="https://img.shields.io/badge/Live-Demo-00C9A7?style=flat-square&logo=render&logoColor=white" alt="Live Demo" />
-</a>
-
-A full-stack file-sharing application focused on controlled file access, secure sharing workflows, and a simple user experience.
+ShieldShare is a full-stack file-sharing application that enables users to upload files and share them through controlled, shareable download links. It provides additional access-control options to make file sharing more flexible and manageable.
 
 **Key Highlights**
-
-- File uploads and shareable download links.
-- Optional password protection.
-- Time-limited file availability.
-- One-time download functionality.
-- Responsive interface and clipboard-based link sharing.
+- Uploads files and generates shareable download links.
+- Supports optional password protection for shared files.
+- Allows users to configure file-link expiration.
+- Provides one-time download functionality for controlled access.
+- Includes clipboard-based link sharing and a responsive interface.
 
 **Tech Stack:** React.js · Node.js · Express.js · MongoDB · Multer · Tailwind CSS
 
@@ -187,27 +140,14 @@ A full-stack file-sharing application focused on controlled file access, secure 
 
 ### 📄 5. CV Spark — AI-Powered Resume Builder
 
-<p align="center">
-  <img width="1912" height="986" alt="Screenshot 2026-12-11 193931" src="https://github.com/user-attachments/assets/f2ab412e-7095-43ed-b861-a541ee053a7c" />
-
-</p>
-
-<a href="https://github.com/Sangeeta-20-stack/ResumeBuilder">
-  <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github" alt="GitHub Repository" />
-</a>
-<a href="https://cvspark-236p.onrender.com/">
-  <img src="https://img.shields.io/badge/Live-Demo-00C9A7?style=flat-square&logo=render&logoColor=white" alt="Live Demo" />
-</a>
-
-A resume-building application that helps users create, customize, and manage professional resumes with ATS-focused features.
+CV Spark is a resume-building platform that helps users create and customize professional resumes through a structured editing experience. It combines resume management, customizable templates, and ATS-focused analysis to help candidates improve how their resumes align with job requirements.
 
 **Key Highlights**
-
-- Create, edit, and delete resumes.
-- Multiple resume templates and customization options.
-- Real-time ATS score calculation.
-- Role-specific keyword detection.
-- Resume preview and PDF download.
+- Supports creating, editing, and deleting resumes.
+- Offers multiple resume templates and customization options.
+- Calculates ATS-focused resume scores.
+- Identifies role-specific keywords to help improve resume relevance.
+- Provides resume previews and PDF downloads.
 
 **Tech Stack:** React.js · Tailwind CSS · Node.js · Express.js · MongoDB · JWT
 
@@ -215,36 +155,16 @@ A resume-building application that helps users create, customize, and manage pro
 
 ### 🌿 6. HerbVerse — Virtual Herbal Garden
 
-<p align="center">
-  <img width="1880" height="986" alt="Screenshot 2026-12-11 194451" src="https://github.com/user-attachments/assets/75727345-af4c-457f-b549-6b7a4ba80184" />
-
-</p>
-
-<a href="https://github.com/Sangeeta-20-stack/HerbVerse">
-  <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=flat-square&logo=github" alt="GitHub Repository" />
-</a>
-<a href="https://herbverse.onrender.com/">
-  <img src="https://img.shields.io/badge/Live-Demo-22C55E?style=flat-square&logo=render&logoColor=white" alt="Live Demo" />
-</a>
-
-An interactive virtual herbal garden that combines 3D visualization and botanical information to make exploring medicinal plants more engaging.
+HerbVerse is an interactive virtual herbal garden that brings medicinal plants to life through 3D visualization and digital botanical information. Users can explore plant profiles and experience guided virtual tours, while administrators can manage the garden's content and user access.
 
 **Key Highlights**
-
-- Detailed medicinal plant profiles.
-- Interactive 3D plant models using GLB assets.
-- Virtual tours with automatic model rotation and timed transitions.
-- Role-based access for guests, users, and administrators.
-- Admin functionality for managing plants, users, and tours.
+- Presents botanical information, medicinal uses, and details about individual plants.
+- Integrates interactive 3D plant models using GLB assets.
+- Provides virtual tours with automatic model rotation and timed transitions.
+- Implements role-based access for guests, registered users, and administrators.
+- Includes administrative features to manage plants, users, and virtual tours.
 
 **Tech Stack:** React.js · Three.js · React Three Fiber · Drei · Node.js · Express.js · MongoDB · JWT
-
----
-
-\<p align="center">   \<b>💡 From AI-powered applications to interactive learning experiences, I enjoy building technology that solves practical problems.\</b> \</p>
-
-\<p align="center">   \<a href="[https://github.com/Sangeeta-20-stack?tab=repositories](https://github.com/Sangeeta-20-stack?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore All Repositories" />   \</a> \</p>
-
 
 ---
 
