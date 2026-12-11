@@ -51,31 +51,35 @@ I'm a final-year Information Technology student passionate about building scalab
 
 ## 🚀 Featured Projects
 
-### 🤖 PrepMind AI
+### 🤖 [PrepMind AI](https://github.com/Sangeeta-20-stack/PrepMind-AI)
 An AI-powered interview preparation platform that generates role-specific interview questions and answers using the Gemini API.
 
 **Tech:** MongoDB, Express.js, React.js, Node.js, Gemini API
 
-### 🔐 SheildShare
-A secure file-sharing application focused on making file exchange simple and reliable.
+### 🧬 [OncoVista](https://github.com/Sangeeta-20-stack/OncoVista)
+A Machine Learning project that predicts cancer stages using omics data, leveraging a Support Vector Machine (SVM) model for classification.
 
-**Tech:** Full-stack web development
+**Tech:** Python, Machine Learning, SVM, Omics Data
 
-### 📄 CV Spark
-A resume builder application featuring CRUD operations and REST API integration.
+### 📊 [FlowViz](https://github.com/Sangeeta-20-stack/FlowViz)
+An interactive DSA visualization website designed to help users understand data structures and algorithms through visual representations.
+
+**Tech:** Web Development, JavaScript, Data Structures & Algorithms
+
+### 🔐 [ShieldShare](https://github.com/Sangeeta-20-stack/ShieldShare)
+A secure file-sharing application designed to simplify file exchange while focusing on security and usability.
+
+**Tech:** Full Stack Web Development
+
+### 📄 [ResumeBuilder](https://github.com/Sangeeta-20-stack/ResumeBuilder)
+A resume-building application that allows users to create and manage resumes with CRUD functionality and REST API integration.
 
 **Tech:** React.js, REST APIs, Backend Development
 
-### 🌿 HerbVerse
-An interactive virtual herbal garden featuring 3D plant experiences.
+### 🌿 [HerbVerse](https://github.com/Sangeeta-20-stack/HerbVerse)
+An interactive virtual herbal garden that combines web technologies and 3D visualization to explore medicinal plants.
 
-**Tech:** JavaScript, Three.js, React.js
-
-### 🧬 OncoVista
-
-A Machine Learning project that predicts cancer stages using omics data, leveraging a **Support Vector Machine (SVM)** model for classification.
-
-**Tech:** Python, Machine Learning, SVM, Omics Data Set
+**Tech:** JavaScript, Three.js, HTML, CSS
 
 ---
 
